@@ -1,7 +1,8 @@
+
 {
   "name": "task-tracker-2026-liana-hovsepyan",
   "version": "1.0.0",
-  "description": "Full-Stack Task Tracker built with React, Node.js, Express, and MongoDB integration for TUMO Labs Station 3",
+  "description": "Full-Stack Task Tracker built with HTML, CSS, JavaScript, Node.js, and Express for TUMO Labs Station 3",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"
